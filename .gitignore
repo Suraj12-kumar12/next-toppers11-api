@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.dart_tool/
+build/
+.flutter-plugins
+node_modules/
+dist/
+*.json
+!package.json
+!firebase.json
